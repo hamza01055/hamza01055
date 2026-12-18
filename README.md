@@ -2,17 +2,15 @@
 
 <img width="2744" height="1536" alt="Gemini_Generated_Image_c8ouidc8ouidc8ou" src="https://github.com/user-attachments/assets/497139b4-5233-4b44-bb5f-f935bba8bd05" />
 
-## <img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="30" />About Me 
-> *"If you want to be the best, you have to work more than the rest."*
+## <img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="30" />About Me
 
-- **Currently Working On:** Agentic AI systems, RAG applications, and production-ready AI workflows </br> 
-- **Expert In:** Python, FastAPI, LangChain, LangGraph, and Retrieval-Augmented Generation (RAG)   </br> 
-- **Looking to Collaborate:** AI-powered applications, multi-agent systems, and full-stack AI platforms   </br> 
-- **Ask Me About:** LLM engineering, multi-agent workflows, computer vision, and REST API development </br> 
-- **Education:** BS Artificial Intelligence (2022 – 2026) at Islamia University of Bahawalpur   </br> 
-- **Location:** Pakistan
+Hey, I'm **Hamza Shahzad**, an AI graduate and developer from Pakistan 🇵🇰.
 
----
+I'm passionate about Artificial Intelligence, building practical AI solutions, and exploring research opportunities. My interests include Machine Learning, Deep Learning, Generative AI, LLMs, and AI Agents.
+
+I enjoy experimenting with new ideas, working on AI projects, and exploring how research can solve real-world problems.
+
+Always learning, researching, and building. 🚀
  
 
 
@@ -35,11 +33,13 @@
 
 ## 🎡 Current Focus
 
-- **Expertise:** RAG applications and multi-agent AI workflows built with LangChain and LangGraph
-- **Development:** End-to-end AI products — FastAPI backends, React/Flutter frontends, Docker deployments
-- **Focus:** Production AI systems, vector databases (FAISS, ChromaDB), and computer vision
-- **Collaboration:** Open to impactful AI projects and real-world problem solving
 
+
+- **AI Engineering:** Building RAG applications and multi-agent systems with LangChain and LangGraph.
+- **Development:** Creating end-to-end AI products using FastAPI, React, Flutter, and Docker.
+- **Research & Exploration:** Exploring Agentic AI, LLMs, computer vision, and emerging AI technologies.
+- **Technologies:** Working with vector databases like FAISS and ChromaDB.
+- **Collaboration:** Open to meaningful AI projects, research collaborations, and open-source contributions.
 ---
 ###
 <h2 align="center">Profile View</h1>
@@ -62,13 +62,4 @@
 <a href="https://www.linkedin.com/in/hamza-shahzad-667602355" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Hamza Shahzad"/>
  </a>
-  <a href="https://x.com/" target="_blank">
-  <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
- </a>
-   <a href="mailto:hamzashahzad78374@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Hamza Shahzad" />
- </a> 
- <a href="https://github.com/hamza01055" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Hamza Shahzad" />
- </a>
-
+  
