@@ -39,48 +39,48 @@
 <div align="center">
 
 ### 💻 Programming Languages:
-<img src="https://skillicons.dev/icons?i=python" width="50" alt="Python" />
-<img src="https://skillicons.dev/icons?i=cs" width="70" alt="C#" />
-<img src="https://skillicons.dev/icons?i=java" width="50" alt="Java" />
-<img src="https://skillicons.dev/icons?i=js" width="70" alt="JavaScript" />
-<img src="https://skillicons.dev/icons?i=cpp" width="70" alt="C++" />
-<img src="https://skillicons.dev/icons?i=ts" alt="icon" width="65" height="65" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="50" alt="Python" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="70" alt="C#" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" alt="Java" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="70" alt="JavaScript" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="70" alt="C++" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="65" height="65" />
 
 <img src="https://skillicons.dev/icons?i=c,dart" width="90" />
 
 ### 🌐 Frontend Development:
-<img src="https://skillicons.dev/icons?i=react" width="60" alt="React" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="60" alt="React" />
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,redux" width="300" />
 
 ### ⚙️ Backend Development:
-<img src="https://skillicons.dev/icons?i=django" width="40" alt="Django" />
-<img src="https://skillicons.dev/icons?i=graphql" width="40" alt="GraphQL" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" width="40" alt="Django" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" width="40" alt="GraphQL" />
 <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,spring,kafka,rabbitmq" width="400" />
 
 ### 🤖 AI & Machine Learning:
 <img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch,anaconda" width="224" />
-<img src="https://cdn.simpleicons.org/numpy/013243" width="56" alt="NumPy" />
-<img src="https://cdn.simpleicons.org/pandas/150458" width="56" alt="Pandas" />
-<img src="https://cdn.simpleicons.org/langgraph/white" width="40" alt="LangGraph" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" width="58"  alt="Jupyter" />
-<img src="https://cdn.simpleicons.org/keras/D00000" width="40" alt="Keras" />
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/openai.svg" width="40" alt="OpenAI" />
-<img src="https://cdn.simpleicons.org/langchain/white" width="40" alt="LangChain" />
-<img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="40" alt="Hugging Face" />
-<img src="https://cdn.simpleicons.org/opencv/5C3EE8" width="40" alt="OpenCV" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="50" alt="Matplotlib" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="56" alt="NumPy" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="56" alt="Pandas" />
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/langgraph.svg" width="40" alt="LangGraph" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original-wordmark.svg" width="58"  alt="Jupyter" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/keras/keras-original.svg" width="40" alt="Keras" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white" width="40" alt="OpenAI" />
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/langchain.svg" width="40" alt="LangChain" />
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/huggingface.svg" width="40" alt="Hugging Face" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="40" alt="OpenCV" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" width="50" alt="Matplotlib" />
 
 
 ### 🗄️ Databases:
-<img src="https://skillicons.dev/icons?i=mysql" width="80" alt="MySQL" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="80" alt="MySQL" />
 <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,dynamodb,firebase" width="400" />
 
 ### 🔧 Tools & Technologies:
-<img src="https://skillicons.dev/icons?i=docker" width="60" alt="Docker" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="60" alt="Docker" />
 <img src="https://skillicons.dev/icons?i=git,vscode,visualstudio" width="150" />
-<img src="https://cdn.simpleicons.org/n8n/EA4B71" width="50" alt="n8n" />
-<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="50" alt="Streamlit" />
-<img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/canva.svg" width="50" alt="Canva" />
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/n8n.svg" width="50" alt="n8n" />
+<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/streamlit.svg" width="50" alt="Streamlit" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/canva/canva-original.svg" width="50" alt="Canva" />
 <img src="https://skillicons.dev/icons?i=figma,postman,linux&theme=dark" width="150" />
 
 </div>
@@ -89,11 +89,11 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=hamza01055&theme=dark&hide_border=true&bg_color=0D1117&ring_color=00D4FF&title_color=00D4FF&text_color=C9D1D9&icon_color=00D4FF&include_all_commits=false&count_private=false" width="100%" style="display:block; margin:0;" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=hamza01055&theme=dark&hide_border=true&bg_color=0D1117&ring_color=00D4FF&title_color=00D4FF&text_color=C9D1D9&icon_color=00D4FF&include_all_commits=false&count_private=false" width="100%" style="display:block; margin:0;" alt="GitHub Stats" />
       <br/>
- <img src="https://github-readme-streak-stats.herokuapp.com/?user=hamza01055&theme=dark&hide_border=true&background=0D1117&stroke=0000&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" width="100%" height="195"  style="display:block; margin:0;" alt="Streak Stats" />
+ <img src="https://streak-stats.demolab.com/?user=hamza01055&theme=dark&hide_border=true&background=0D1117&stroke=0000&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF" width="100%" height="195"  style="display:block; margin:0;" alt="Streak Stats" />
       <br/>
-      <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=hamza01055&theme=dark&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9&layout=compact" width="100%" style="display:block; margin:0;" alt="Top Languages" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamza01055&theme=dark&hide_border=true&bg_color=0D1117&title_color=00D4FF&text_color=C9D1D9&layout=compact" width="100%" style="display:block; margin:0;" alt="Top Languages" />
     </td>
     <td width="50%" valign="center">
       <img src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" width="100%" alt="Programming GIF" />
