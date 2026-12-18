@@ -39,22 +39,22 @@
 <div align="center">
 
 ### 💻 Programming Languages:
-<img src="https://techstack-generator.vercel.app/python-icon.svg" width="50" alt="Python" />
-<img src="https://techstack-generator.vercel.app/csharp-icon.svg" width="70" alt="C#" />
-<img src="https://techstack-generator.vercel.app/java-icon.svg" width="50" alt="Java" />
-<img src="https://techstack-generator.vercel.app/js-icon.svg" width="70" alt="JavaScript" />
-<img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="70" alt="C++" />
-<img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="65" height="65" />
+<img src="https://skillicons.dev/icons?i=python" width="50" alt="Python" />
+<img src="https://skillicons.dev/icons?i=cs" width="70" alt="C#" />
+<img src="https://skillicons.dev/icons?i=java" width="50" alt="Java" />
+<img src="https://skillicons.dev/icons?i=js" width="70" alt="JavaScript" />
+<img src="https://skillicons.dev/icons?i=cpp" width="70" alt="C++" />
+<img src="https://skillicons.dev/icons?i=ts" alt="icon" width="65" height="65" />
 
 <img src="https://skillicons.dev/icons?i=c,dart" width="90" />
 
 ### 🌐 Frontend Development:
-<img src="https://techstack-generator.vercel.app/react-icon.svg" width="60" alt="React" />
+<img src="https://skillicons.dev/icons?i=react" width="60" alt="React" />
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,redux" width="300" />
 
 ### ⚙️ Backend Development:
-<img src="https://techstack-generator.vercel.app/django-icon.svg" width="40" alt="Django" />
-<img src="https://techstack-generator.vercel.app/graphql-icon.svg" width="40" alt="GraphQL" />
+<img src="https://skillicons.dev/icons?i=django" width="40" alt="Django" />
+<img src="https://skillicons.dev/icons?i=graphql" width="40" alt="GraphQL" />
 <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,spring,kafka,rabbitmq" width="400" />
 
 ### 🤖 AI & Machine Learning:
@@ -72,11 +72,11 @@
 
 
 ### 🗄️ Databases:
-<img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="80" alt="MySQL" />
+<img src="https://skillicons.dev/icons?i=mysql" width="80" alt="MySQL" />
 <img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,redis,dynamodb,firebase" width="400" />
 
 ### 🔧 Tools & Technologies:
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" width="60" alt="Docker" />
+<img src="https://skillicons.dev/icons?i=docker" width="60" alt="Docker" />
 <img src="https://skillicons.dev/icons?i=git,vscode,visualstudio" width="150" />
 <img src="https://cdn.simpleicons.org/n8n/EA4B71" width="50" alt="n8n" />
 <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="50" alt="Streamlit" />
